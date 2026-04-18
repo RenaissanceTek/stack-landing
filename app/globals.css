@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #080b13;
+  color: #e4e8ee;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.hero-gradient {
+  background:
+    radial-gradient(ellipse at top left, rgba(20, 184, 166, 0.18), transparent 55%),
+    radial-gradient(ellipse at bottom right, rgba(94, 234, 212, 0.12), transparent 60%),
+    linear-gradient(180deg, #0b1019 0%, #080b13 100%);
+}
